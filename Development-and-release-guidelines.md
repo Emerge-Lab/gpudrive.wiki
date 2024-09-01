@@ -16,20 +16,37 @@ We are currently working towards release `v0.3.0`. Features to be included in th
 
 ```mermaid
 ---
-title: GPUDrive development
+title: GPUDrive dev workflow example
 ---
-gitGraph
-   commit
-   commit
-   branch develop
-   checkout develop
-   commit
-   commit
-   checkout main
-   merge develop
-   commit tag: "release v0.3.0"
-   commit
+    gitGraph
+        commit
+        branch feature/behavioral-cloning
+        branch feature/resample-scenes
+        branch release
+
+        checkout release
+        commit id: "Current release" tag: "v0.2.0"
+
+        checkout feature/behavioral-cloning
+        commit id: "Behavioral Cloning 1"
+        commit id: "Behavioral Cloning 2"
+
+        checkout feature/resample-scenes
+        commit id: "Resample Scene 1"
+        commit id: "Resample Scene 2"
+        commit id: "Resample Scene 3"
+
+        checkout main
+        merge feature/behavioral-cloning id: "Merge BC"
+
+        checkout feature/resample-scenes
+        commit id: "Resample Scene 4"
+
+        checkout main
+        merge feature/resample-scenes id: "Merge RS"
+        merge release id: "New Release" tag: "v0.3.0"
 ```
+
 
 ### 2. **Development Workflow**
    1. **Create a Feature Branch**:
