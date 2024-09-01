@@ -1,5 +1,3 @@
-# GPUDrive dev and release guidelines
-
 ## General guidelines
 
 ### 1. **Branching Strategy**
