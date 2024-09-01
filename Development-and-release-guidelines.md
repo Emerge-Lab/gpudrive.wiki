@@ -28,7 +28,7 @@ We are currently working towards release `v0.3.0`. Features to be included in th
    4. **Code Review and Testing**:
       - At least one other team member must review the PR before merging.
       - Use automated tests to ensure the code works as expected and doesn't introduce new issues.
-      - Conduct performance tests, particularly for GPU-related changes.
+      - Conduct performance tests, such as the [learning benchmark](https://github.com/Emerge-Lab/gpudrive/blob/main/CONTRIBUTING.md#learning-benchmark-).
    5. **Merge to Development**:
       - After approval, the PR can be merged into the `development` branch.
       - Delete the feature branch after merging to keep the repository clean.
