@@ -1,3 +1,9 @@
+## Release tracker 
+
+### `v.0.3.0`
+
+We are currently working towards release `v0.3.0`. Features to be included in this release are found [here](https://github.com/orgs/Emerge-Lab/projects/3/views/1).
+
 ## General guidelines
 
 ### 1. **Branching Strategy**
@@ -5,6 +11,8 @@
    - **Development Branch** (`development`): This is the active development branch where all feature branches are merged after review and testing.
    - **Feature Branches**: Each new feature, bug fix, or enhancement should be developed in its own branch, branched off from `development`.
    - **Hot-fixes**: Hot-fixes, bugs, or breaking issues can be directly committed to the main branch to ensure immediate resolution, followed by merging these changes back into the development branch to keep all branches synchronized. 
+
+![gpudrive_dev](https://github.com/user-attachments/assets/454f35c5-6308-48ec-a1f8-d989a7ff61b9)
 
 ### 2. **Development Workflow**
    1. **Create a Feature Branch**:
@@ -43,9 +51,3 @@
    6. **Post-Release**:
       - Merge `main` back into `development` to ensure that `development` has the latest stable code.
       - Archive the `release-X.Y` branch if no further changes are expected.
-
-![gpudrive_dev](https://github.com/user-attachments/assets/454f35c5-6308-48ec-a1f8-d989a7ff61b9)
-
-## Release tracker `v.0.3.0`
-
-We are currently working towards release `v0.3.0`. Features to be included in this release are found [here](https://github.com/orgs/Emerge-Lab/projects/3/views/1).
