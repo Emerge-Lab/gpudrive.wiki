@@ -4,6 +4,7 @@
 
 We are currently working towards release `v0.3.0`. Features to be included in this release are found [here](https://github.com/orgs/Emerge-Lab/projects/3/views/1).
 
+
 ## General guidelines
 
 ### 1. **Branching Strategy**
@@ -12,7 +13,23 @@ We are currently working towards release `v0.3.0`. Features to be included in th
    - **Feature Branches**: Each new feature, bug fix, or enhancement should be developed in its own branch, branched off from `development`.
    - **Hot-fixes**: Hot-fixes, bugs, or breaking issues can be directly committed to the main branch to ensure immediate resolution, followed by merging these changes back into the development branch to keep all branches synchronized. 
 
-![gpudrive_dev](https://github.com/user-attachments/assets/454f35c5-6308-48ec-a1f8-d989a7ff61b9)
+
+```mermaid
+---
+title: GPUDrive development
+---
+gitGraph
+   commit
+   commit
+   branch develop
+   checkout develop
+   commit
+   commit
+   checkout main
+   merge develop
+   commit tag: "release v0.3.0"
+   commit
+```
 
 ### 2. **Development Workflow**
    1. **Create a Feature Branch**:
