@@ -23,8 +23,8 @@ cd gpudrive
 - 1. Create a directory for overlay files:
 
 ```bash
-mkdir -p /scratch/$USER/image
-cd /scratch/$USER/image
+mkdir -p /home/$USER/integrations/hpc
+cd /home/$USER/integrations/hpc
 ```
 - 2. Copy and decompress the overlay image:
    
@@ -38,7 +38,7 @@ Note: There are other overlay images that should work fine as well.
 - 3. Verify the decompressed overlay image exists:
 
 ```bash
-ls /scratch/$USER/image
+ls /home/$USER/integrations/hpc
 ```
 
 ### Step 4: Launch Singularity container
@@ -46,7 +46,7 @@ ls /scratch/$USER/image
 Run the following to start the container with GPU support and the overlay image:
 
 ```bash
-singularity exec --nv --overlay /scratch/$USER/image/overlay-50G-10M.ext3:rw \
+singularity exec --nv --overlay /home/$USER/integrations/hpc/overlay-50G-10M.ext3:rw \
 /scratch/work/public/singularity/cuda12.2.2-cudnn8.9.4-devel-ubuntu22.04.3.sif /bin/bash
 ```
 
