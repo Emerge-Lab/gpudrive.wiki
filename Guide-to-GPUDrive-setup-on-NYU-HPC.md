@@ -99,43 +99,11 @@ cd ..
 error
 
 ```
-(.venv) Singularity> cmake .. -DCMAKE_BUILD_TYPE=Release
-CMake Error at CMakeLists.txt:4 (include):
-  include could not find requested file:
-
-    /home/dc4971/gpudrive/external/madrona/cmake/madrona_init.cmake
-
-
--- The C compiler identification is GNU 11.4.0
--- The CXX compiler identification is GNU 11.4.0
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: /usr/bin/cc - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Detecting CXX compiler ABI info
--- Detecting CXX compiler ABI info - done
--- Check for working CXX compiler: /usr/bin/c++ - skipped
--- Detecting CXX compile features
--- Detecting CXX compile features - done
-CMake Error at CMakeLists.txt:8 (include):
-  include could not find requested file:
-
-    setup
-
-
-CMake Error at CMakeLists.txt:9 (include):
-  include could not find requested file:
-
-    dependencies
-
-
-
-
-
-
-CMake Error at external/CMakeLists.txt:1 (set):
-  Maximum recursion depth of 1000 exceeded
+-- Including X11 support
+-- Found X11: /usr/include   
+-- Using the multi-header code from /home/dc4971/gpudrive/external/json/include/
+CMake Error at src/CMakeLists.txt:65 (madrona_python_module):
+  Unknown CMake command "madrona_python_module".
 
 
 -- Configuring incomplete, errors occurred!
