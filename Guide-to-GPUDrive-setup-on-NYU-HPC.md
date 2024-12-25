@@ -1,4 +1,4 @@
-## Installation (First Time Only)
+## 🧱 Installation (first time only)
 
 ### Step 1: Clone the repository
 Clone the `gpudrive` repository into your `/scratch/$USER` directory.
@@ -46,9 +46,14 @@ singularity exec --nv --overlay /scratch/$USER/image/overlay-50G-10M.ext3:rw \
 /scratch/work/public/singularity/cuda12.2.2-cudnn8.9.4-devel-ubuntu22.04.3.sif /bin/bash
 ```
 
+you will see:
+```bash
+Singularity> 
+```
+
 ---
 
-> More details about steps 3 and 4 [here](https://sites.google.com/nyu.edu/nyu-hpc/hpc-systems/greene/software/singularity-with-miniconda).
+> Details on Sinularity and overlay images on NYU HPC [here](https://sites.google.com/nyu.edu/nyu-hpc/hpc-systems/greene/software/singularity-with-miniconda).
 
 ---
 
