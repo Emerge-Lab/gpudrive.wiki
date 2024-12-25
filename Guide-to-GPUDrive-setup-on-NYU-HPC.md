@@ -23,8 +23,8 @@ cd gpudrive
 - 1. Create a directory for overlay files:
 
 ```bash
-mkdir -p /home/$USER/integrations/hpc
-cd /home/$USER/integrations/hpc
+mkdir -p /home/$USER/gpudrive/integrations/hpc
+cd /home/$USER/gpudrive/integrations/hpc
 ```
 - 2. Copy and decompress the overlay image:
    
@@ -52,7 +52,7 @@ cd ..
 ```
 
 ```bash
-singularity exec --nv --overlay /home/$USER/integrations/hpc/overlay-10GB-400K.ext3:rw \
+singularity exec --nv --overlay /home/$USER/gpudrive/integrations/hpc/overlay-10GB-400K.ext3:rw \
 /scratch/work/public/singularity/cuda12.2.2-cudnn8.9.4-devel-ubuntu22.04.3.sif /bin/bash
 ```
 
