@@ -75,9 +75,9 @@ srun --nodes=1 --tasks-per-node=1 --cpus-per-task=1 --mem=10GB --gres=gpu:1 \
 >>> srun: job 55367179 has been allocated resources
 ```
 
-Ask Eugene for your account number.
+Ask Eugene for your account code.
 
-### Step 5: Set up Python environment
+### Step 6: Set up Python environment
 
 1. Inside the Singularity container, create a virtual environment:
 
@@ -94,9 +94,9 @@ Now you will see:
 (/scratch/username/.conda/gpudrive) Singularity>
 ```
 
-### Step 6: Build GPUDrive
+### Step 7: Build GPUDrive
 
-For detailed instructions, see the GPUDrive README. Here we use the manual install option.
+For details, see the GPUDrive README. Here we use the manual install option.
 
 1. Build C++ codebase:
 Inside the `gpudrive` folder, do:
@@ -108,7 +108,7 @@ make -j 32 # cores to build with, e.g. 32
 cd ..
 ```
 
-### Step 7: Verify installation
+### Step 8: Verify installation
 
 ```python
 # Launch Python
