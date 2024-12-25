@@ -172,6 +172,12 @@ python baselines/ippo/ippo_pufferlib.py
 ```
 
 
-## ⚡️ Usage | sbatch
+## 🚀 Usage | sbatch
 
-TODO
+1. Define run configurations and hyperparameters to sweep over in `generate_sbatch.py` and run it. This stores an `sbatch` script for you in `LOG_FOLDER`.
+
+2. Submit the jobs using
+
+```bash
+sbatch hpc/run_scripts/<your_file>.sh
+```
