@@ -70,6 +70,7 @@ Singularity>
 srun --nodes=1 --tasks-per-node=1 --cpus-per-task=1 --mem=10GB --gres=gpu:1 \
 --time=1:00:00 --account=<ASK> --pty /bin/bash
 ```
+Ouput:
 ```bash
 >>> srun: job 55367179 queued and waiting for resources
 >>> srun: job 55367179 has been allocated resources
@@ -140,24 +141,32 @@ If there are no errors, the installation is successful.
 ## ⚡️ Usage 
 
 
-1. Request an interactive compute node:
-   ```bash
-   srun --nodes=1 --tasks-per-node=1 --cpus-per-task=1 --mem=10GB --gres=gpu:1 \
-   --time=1:00:00 --partition=<gpu_partition> --pty /bin/bash
-   ```
-   Replace `<gpu_partition>` with the appropriate partition (e.g., `short`, `gpu`).
+1. Request an interactive compute node, e.g:
+```bash
+srun --nodes=1 --tasks-per-node=1 --cpus-per-task=1 --mem=10GB --gres=gpu:1 \
+--time=1:00:00 --account=<account_number> --pty /bin/bash
+```
+Replace `<account_number>` with the your project number.
 
-2. Navigate to the repository:
-   ```bash
-   cd /home/$USER/gpudrive
-   ```
+2. Navigate to repository:
+```bash
+cd /home/$USER/gpudrive
+```
 
 3. Launch the Singularity image:
-   ```bash
-   ...
-   ```
+
+```bash
+singularity exec --nv --overlay /home/$USER/gpudrive/integrations/hpc/overlay-10GB-400K.ext3:rw \
+/scratch/work/public/singularity/cuda12.2.2-cudnn8.9.4-devel-ubuntu22.04.3.sif /bin/bash
+```
 
 4. Activate the virtual environment:
-   ```bash
-   source .venv/bin/activate
-   ```
+```bash
+conda activate gpudrive 
+```
+
+5. Run experiments!
+
+```python
+python baselines/ippo/ippo_pufferlib.py
+```
