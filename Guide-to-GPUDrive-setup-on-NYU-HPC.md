@@ -16,13 +16,13 @@ cd gpudrive
 
 ### Step 3: Set up overlay image
 
-- 1. Create a directory for overlay files:
+- Create a directory for overlay files:
 
 ```bash
 mkdir -p /home/$USER/gpudrive/integrations/hpc
 cd /home/$USER/gpudrive/integrations/hpc
 ```
-- 2. Copy and decompress the overlay image:
+- Copy and decompress the overlay image:
    
 ```bash
 cp /scratch/work/public/overlay-fs-ext3/overlay-10GB-400K.ext3.gz .
@@ -31,7 +31,7 @@ gunzip overlay-10GB-400K.ext3.gz
 
 This may take a couple of minutes, depending on the size of the overlay image.
 
-Note: There are other overlay images that should work fine as well. 
+Note: Other overlay images should work fine as well. 
 
 
 - 3. Verify the decompressed overlay image exists:
@@ -84,7 +84,7 @@ Ask Eugene for your account code.
 
 ### Step 6: Set up Python environment
 
-1. Inside the Singularity container, create a virtual environment:
+- Inside the Singularity container, create a virtual environment:
 
 - One-off step: Create conda environment with Python 3.10
 ```bash
@@ -103,7 +103,7 @@ Now you will see:
 
 For details, see the GPUDrive README. Here we use the manual install option.
 
-1. Build C++ codebase:
+- Build C++ codebase:
 Inside the `gpudrive` folder, do:
 ```bash
 mkdir build
@@ -120,7 +120,7 @@ if successful, you'll see
 [100%] Built target my_tests
 ```
 
-2. Setup Python components
+- Setup Python components
 ```bash
 pip install -e . # Add -Cpackages.madrona_escape_room.ext-out-dir=PATH_TO_YOUR_BUILD_DIR on Windows
 ```
