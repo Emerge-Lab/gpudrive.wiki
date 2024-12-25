@@ -99,7 +99,7 @@ Now you will see:
 (/scratch/username/.conda/gpudrive) Singularity>
 ```
 
-### Step 7: Build GPUDrive
+### Step 7: Setup GPUDrive
 
 For details, see the GPUDrive README. Here we use the manual install option.
 
@@ -118,6 +118,11 @@ if successful, you'll see
 ```bash
 [100%] Linking CXX executable my_tests
 [100%] Built target my_tests
+```
+
+2. Setup Python components
+```bash
+pip install -e . # Add -Cpackages.madrona_escape_room.ext-out-dir=PATH_TO_YOUR_BUILD_DIR on Windows
 ```
 
 ### Step 8: Verify installation
