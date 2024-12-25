@@ -5,7 +5,7 @@ TODO
 ## 🧱 Installation (first time only)
 
 ### Step 1: Clone the repository
-Clone the `gpudrive` repository into your `/home/$USER` directory.
+Clone the `gpudrive` repository into your `/home/$USER` directory ([info on HPC directories and data management](https://sites.google.com/nyu.edu/nyu-hpc/hpc-systems/hpc-storage/data-management)).
 
 ```bash
 git clone --recursive https://github.com/Emerge-Lab/gpudrive.git
