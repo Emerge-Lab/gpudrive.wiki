@@ -78,7 +78,7 @@ conda activate gpudrive
 
 Now you will see:
 ```bash
-(/scratch/dc4971/.conda/gpudrive) Singularity>
+(/scratch/username/.conda/gpudrive) Singularity>
 ```
 
 ### Step 6: Build GPUDrive
@@ -95,43 +95,7 @@ make -j 32 # cores to build with, e.g. 32
 cd ..
 ```
 
-**TODO: error**
-
-```
-(.venv) Singularity> cmake .. -DCMAKE_BUILD_TYPE=Release
->>> -- Could NOT find Python: Found unsuitable version "3.8.3", but required is at least "3.9" (found /home/dc4971/gpudrive/.venv/bin/python3, found components: Interpreter Development.Module)
--- Could NOT find Python: Found unsuitable version "3.8.3", but required is at least "3.9" (found /home/dc4971/gpudrive/.venv/bin/python3, found components: Interpreter Development.Module)
--- Populating madronaprecompileddeps
--- Configuring done
--- Generating done
--- Build files have been written to: /home/dc4971/gpudrive/build/_deps/madronaprecompileddeps-subbuild
-[100%] Built target madronaprecompileddeps-populate
--- Tests are disabled. Set FASTFLOAT_TEST to ON to run tests.
--- Adding -Og to compile flag
--- Including X11 support
--- Using the multi-header code from /home/dc4971/gpudrive/external/json/include/
-CMake Error at src/CMakeLists.txt:65 (madrona_python_module):
-  Unknown CMake command "madrona_python_module".
-```
-
---- IN PROGRESS ---
-
-### Step 7: Verify Installation
-1. Exit the Singularity container:
-
-```bash
-exit
-```
-
-2. Relaunch the container using the same command as in Step 4.
-
-3. Inside the container, activate the virtual environment:
-
-```bash
-source .venv/bin/activate
-```
-
-4. Verify the GPUDrive installation:
+### Step 7: Verify installation
 
 ```python
 # Launch Python
