@@ -75,6 +75,11 @@ srun --nodes=1 --tasks-per-node=1 --cpus-per-task=1 --mem=10GB --gres=gpu:1 \
 >>> srun: job 55367179 has been allocated resources
 ```
 
+You will something like:
+```bash
+[08:33:52 Wed Dec 25 2024] username@ga021.hpc.nyu.edu ~/gpudrive
+```
+
 Ask Eugene for your account code.
 
 ### Step 6: Set up Python environment
