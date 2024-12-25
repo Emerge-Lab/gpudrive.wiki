@@ -1,7 +1,3 @@
-## ⚡️ Usage 
-
-TODO
-
 ## 🧱 Installation (first time only)
 
 ### Step 1: Clone the repository
@@ -101,22 +97,26 @@ make -j 32 # cores to build with, e.g. 32
 cd ..
 ```
 
-error
+**TODO: error**
 
 ```
+(.venv) Singularity> cmake .. -DCMAKE_BUILD_TYPE=Release
+>>> -- Could NOT find Python: Found unsuitable version "3.8.3", but required is at least "3.9" (found /home/dc4971/gpudrive/.venv/bin/python3, found components: Interpreter Development.Module)
+-- Could NOT find Python: Found unsuitable version "3.8.3", but required is at least "3.9" (found /home/dc4971/gpudrive/.venv/bin/python3, found components: Interpreter Development.Module)
+-- Populating madronaprecompileddeps
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/dc4971/gpudrive/build/_deps/madronaprecompileddeps-subbuild
+[100%] Built target madronaprecompileddeps-populate
+-- Tests are disabled. Set FASTFLOAT_TEST to ON to run tests.
+-- Adding -Og to compile flag
 -- Including X11 support
--- Found X11: /usr/include   
 -- Using the multi-header code from /home/dc4971/gpudrive/external/json/include/
 CMake Error at src/CMakeLists.txt:65 (madrona_python_module):
   Unknown CMake command "madrona_python_module".
-
-
--- Configuring incomplete, errors occurred!
-See also "/home/dc4971/gpudrive/build/CMakeFiles/CMakeOutput.log".
 ```
 
-
-2. 
+--- IN PROGRESS ---
 
 ### Step 7: Verify Installation
 1. Exit the Singularity container:
@@ -144,7 +144,9 @@ python
 
 If there are no errors, the installation is successful.
 
-### Usage
+
+## ⚡️ Usage 
+
 
 1. Request an interactive compute node:
    ```bash
@@ -155,32 +157,15 @@ If there are no errors, the installation is successful.
 
 2. Navigate to the repository:
    ```bash
-   cd /scratch/$USER/gpudrive
+   cd /home/$USER/gpudrive
    ```
 
 3. Launch the Singularity image:
    ```bash
-   bash ./scripts/hpc/launch_image.sh
+   ...
    ```
 
 4. Activate the virtual environment:
    ```bash
    source .venv/bin/activate
    ```
-
----
-
-Navigate to the repo:
-```shell
-cd /scratch/$USER/gpudrive
-```
-
-Launch the Singularity image:
-```shell
-bash ./scripts/hpc/launch_image.sh
-```
-
-Activate the Python virtual environment:
-```shell
-source .venv/bin/activate
-```
