@@ -75,7 +75,7 @@ srun --nodes=1 --tasks-per-node=1 --cpus-per-task=1 --mem=10GB --gres=gpu:1 \
 >>> srun: job 55367179 has been allocated resources
 ```
 
-You will something like:
+You will see something like:
 ```bash
 [08:33:52 Wed Dec 25 2024] username@ga021.hpc.nyu.edu ~/gpudrive
 ```
@@ -111,6 +111,13 @@ cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
 make -j 32 # cores to build with, e.g. 32
 cd ..
+```
+
+if successful, you'll see
+
+```bash
+[100%] Linking CXX executable my_tests
+[100%] Built target my_tests
 ```
 
 ### Step 8: Verify installation
