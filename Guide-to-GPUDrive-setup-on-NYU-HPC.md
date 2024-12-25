@@ -29,8 +29,8 @@ cd /home/$USER/integrations/hpc
 - 2. Copy and decompress the overlay image:
    
 ```bash
-cp /scratch/work/public/overlay-fs-ext3/overlay-50G-10M.ext3.gz .
-gunzip overlay-50G-10M.ext3.gz
+cp /scratch/work/public/overlay-fs-ext3/overlay-10GB-400K.ext3.gz .
+gunzip overlay-10GB-400K.ext3.gz
 ```
 
 This may take a couple of minutes.
@@ -48,7 +48,11 @@ ls /home/$USER/integrations/hpc
 Run the following to start the container with GPU support and the overlay image:
 
 ```bash
-singularity exec --nv --overlay /home/$USER/integrations/hpc/overlay-50G-10M.ext3:rw \
+cd ..
+```
+
+```bash
+singularity exec --nv --overlay /home/$USER/integrations/hpc/overlay-10GB-400K.ext3:rw \
 /scratch/work/public/singularity/cuda12.2.2-cudnn8.9.4-devel-ubuntu22.04.3.sif /bin/bash
 ```
 
