@@ -82,6 +82,11 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
+Now you will see:
+```bash
+(.venv) Singularity>
+```
+
 ### Step 6: Build GPUDrive
 
 For detailed instructions, see the GPUDrive README. Here we use the manual install option.
