@@ -68,19 +68,17 @@ Singularity>
 
 1. Inside the Singularity container, create a virtual environment:
 
+- One-off step: Create conda environment with Python 3.10
 ```bash
-python3 -m venv .venv
+conda create --name gpudrive python=3.10
 ```
 
-2. Activate the virtual environment:
-
-```bash
-source .venv/bin/activate
-```
+- Activate conda environment
+conda activate gpudrive
 
 Now you will see:
 ```bash
-(.venv) Singularity>
+(/scratch/dc4971/.conda/gpudrive) Singularity>
 ```
 
 ### Step 6: Build GPUDrive
