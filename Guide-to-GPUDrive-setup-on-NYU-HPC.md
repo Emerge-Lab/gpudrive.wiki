@@ -1,4 +1,4 @@
-## 🧱 Installation (first time only)
+# 🧱 Installation (first time only)
 
 ### Step 1: Clone the repository
 Clone the `gpudrive` repository into your `/home/$USER` directory ([info on HPC directories and data management](https://sites.google.com/nyu.edu/nyu-hpc/hpc-systems/hpc-storage/data-management)).
@@ -138,7 +138,7 @@ python3
 
 If there are no errors, the installation is successful.
 
-## ⚡️ Usage 
+# ⚡️ Usage 
 
 
 1. Request an interactive compute node, e.g:
@@ -167,6 +167,6 @@ conda activate gpudrive
 
 5. Run experiments!
 
-```python
+```Python
 python baselines/ippo/ippo_pufferlib.py
 ```
