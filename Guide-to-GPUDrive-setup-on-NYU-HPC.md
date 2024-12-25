@@ -64,6 +64,19 @@ Singularity>
 
 ---
 
+### Step 5: Request a GPU
+
+```bash
+srun --nodes=1 --tasks-per-node=1 --cpus-per-task=1 --mem=10GB --gres=gpu:1 \
+--time=1:00:00 --account=<ASK> --pty /bin/bash
+```
+```bash
+>>> srun: job 55367179 queued and waiting for resources
+>>> srun: job 55367179 has been allocated resources
+```
+
+Ask Eugene for your account number.
+
 ### Step 5: Set up Python environment
 
 1. Inside the Singularity container, create a virtual environment:
