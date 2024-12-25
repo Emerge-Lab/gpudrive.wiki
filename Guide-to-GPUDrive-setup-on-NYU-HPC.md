@@ -122,14 +122,14 @@ if successful, you'll see
 
 - Setup Python components
 ```bash
-pip install -e . # Add -Cpackages.madrona_escape_room.ext-out-dir=PATH_TO_YOUR_BUILD_DIR on Windows
+pip install -e . 
 ```
 
 ### Step 8: Verify installation
 
 ```python
 # Launch Python
-python
+python3
 # Check GPUDrive import
 >>> import gpudrive
 ```
