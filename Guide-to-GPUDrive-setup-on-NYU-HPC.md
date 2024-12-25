@@ -100,12 +100,12 @@ Now you will see:
 (/scratch/username/.conda/gpudrive) Singularity>
 ```
 
-### Step 7: Setup GPUDrive
+### Step 7: Set up GPUDrive
 
 For details, see the GPUDrive README. Here we use the manual install option.
 
 - Build C++ codebase:
-Inside the `gpudrive` folder, do:
+Inside the `gpudrive` folder, run:
 ```bash
 mkdir build
 cd build
@@ -122,6 +122,7 @@ if successful, you'll see
 ```
 
 - Setup Python components
+
 ```bash
 pip install -e . 
 ```
@@ -136,7 +137,6 @@ python3
 ```
 
 If there are no errors, the installation is successful.
-
 
 ## ⚡️ Usage 
 
