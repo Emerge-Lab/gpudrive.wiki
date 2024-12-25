@@ -33,6 +33,8 @@ cp /scratch/work/public/overlay-fs-ext3/overlay-50G-10M.ext3.gz .
 gunzip overlay-50G-10M.ext3.gz
 ```
 
+This may take a couple of minutes.
+
 Note: There are other overlay images that should work fine as well. 
 
 - 3. Verify the decompressed overlay image exists:
