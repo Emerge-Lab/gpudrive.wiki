@@ -1,7 +1,11 @@
+## ⚡️ Usage 
+
+
+
 ## 🧱 Installation (first time only)
 
 ### Step 1: Clone the repository
-Clone the `gpudrive` repository into your `/scratch/$USER` directory.
+Clone the `gpudrive` repository into your `/home/$USER` directory.
 
 ```bash
 git clone --recursive https://github.com/Emerge-Lab/gpudrive.git
