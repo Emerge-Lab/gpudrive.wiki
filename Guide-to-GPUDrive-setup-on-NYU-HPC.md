@@ -33,14 +33,15 @@ cp /scratch/work/public/overlay-fs-ext3/overlay-10GB-400K.ext3.gz .
 gunzip overlay-10GB-400K.ext3.gz
 ```
 
-This may take a couple of minutes.
+This may take a couple of minutes, depending on the size of the overlay image.
 
 Note: There are other overlay images that should work fine as well. 
+
 
 - 3. Verify the decompressed overlay image exists:
 
 ```bash
-ls /home/$USER/integrations/hpc
+ls /home/$USER/gpudrive/integrations/hpc
 ```
 
 ### Step 4: Launch Singularity container
@@ -48,7 +49,7 @@ ls /home/$USER/integrations/hpc
 Run the following to start the container with GPU support and the overlay image:
 
 ```bash
-cd ..
+cd ../..
 ```
 
 ```bash
@@ -81,16 +82,17 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-### Step 6: Install GPUDrive
+### Step 6: Build GPUDrive
 
 For detailed instructions, see the GPUDrive README. Here we use the manual install option.
 
 1. Build C++ codebase:
+Inside the `gpudrive` folder, do:
 ```bash
 mkdir build
 cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
-make -j # cores to build with, e.g. 32
+make -j 32 # cores to build with, e.g. 32
 cd ..
 ```
 
