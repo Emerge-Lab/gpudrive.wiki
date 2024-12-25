@@ -1,5 +1,3 @@
-# Guide to GPUDrive setup on NYU HPC
-
 ## Installation (First Time Only)
 
 ### Step 1: Clone the repository
