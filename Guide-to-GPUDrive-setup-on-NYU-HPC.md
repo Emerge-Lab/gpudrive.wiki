@@ -138,7 +138,7 @@ python3
 
 If there are no errors, the installation is successful.
 
-## ⚡️ Usage 
+## ⚡️ Usage | Interactive node
 
 
 1. Request an interactive compute node, e.g:
@@ -170,3 +170,8 @@ conda activate gpudrive
 ```python
 python baselines/ippo/ippo_pufferlib.py
 ```
+
+
+## ⚡️ Usage | sbatch
+
+TODO
