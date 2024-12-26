@@ -16,25 +16,26 @@ cd gpudrive
 
 ### Step 3: Set up overlay image
 
-- Create a directory for overlay files:
+- Create a directory for overlay files in the `scratch` directory:
 
 ```bash
-mkdir -p /home/$USER/gpudrive/integrations/hpc
-cd /home/$USER/gpudrive/integrations/hpc
+mkdir -p /scratch/$USER/images/gpudrive
+cd /scratch/$USER/images/gpudrive
 ```
+
 - Copy and decompress the overlay image:
    
 ```bash
-cp /scratch/work/public/overlay-fs-ext3/overlay-25GB-500K.ext3.gz .
-gunzip overlay-25GB-500K.ext3.gz
+cp /scratch/work/public/overlay-fs-ext3/overlay-50G-10M.ext3.gz .
+gunzip overlay-50G-10M.ext3.gz
 ```
 
-This may take a couple of minutes, depending on the size of the overlay image.
+This may take a couple of minutes.
 
 - 3. Verify the decompressed overlay image exists:
 
 ```bash
-ls /home/$USER/gpudrive/integrations/hpc
+ls /scratch/$USER/images/gpudrive
 ```
 
 <details>
@@ -42,7 +43,7 @@ ls /home/$USER/gpudrive/integrations/hpc
 
 To explore all available overlay images:
 ```bash
- ls -l /scratch/work/public/overlay-fs-ext3/
+ls -l /scratch/work/public/overlay-fs-ext3/
 ```
 
 </details>
@@ -76,7 +77,7 @@ cd ../..
 ```
 
 ```bash
-singularity exec --nv --overlay /home/$USER/gpudrive/integrations/hpc/overlay-10GB-400K.ext3:rw \
+singularity exec --nv --overlay /scratch/$USER/images/gpudrive/overlay-25GB-500K.ext3:rw \
 /scratch/work/public/singularity/cuda12.2.2-cudnn8.9.4-devel-ubuntu22.04.3.sif /bin/bash
 ```
 
