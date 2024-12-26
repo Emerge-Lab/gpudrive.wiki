@@ -102,54 +102,31 @@ Singularity>
 conda env create -f environment.yml
 ```
 
-Alternatively:
-
-```bash
-conda create --name gpudrive python=3.11
-```
-
-Why use conda? Currently, conda is the only way to use a Python version > 3.8.6 on the cluster without Docker. 
+Why use conda? Currently, conda is the only way to use a Python version > 3.8.6 on the NYU HPC without Docker. 
 
 - Activate conda environment
 ```bash
 conda activate gpudrive
 ```
 
-Now you will see:
+Now you should see:
 ```bash
 (/scratch/username/.conda/gpudrive) Singularity>
 ```
 
 ### Step 7: Set up GPUDrive
 
-We use the manual install option to set up GPUDrive, see the readme for details.
+We use the manual install option to set up GPUDrive, see the README for details.
 
 ```bash
 poetry install
 ```
 
-
-- Build C++ codebase:
-Inside the `gpudrive` folder, run:
-```bash
-mkdir build
-cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release
-make -j 32 # cores to build with, e.g. 32
-cd ..
-```
-
-if successful, you'll see
+If successful, you'll see
 
 ```bash
 [100%] Linking CXX executable my_tests
 [100%] Built target my_tests
-```
-
-- Then, install the Python components
-
-```bash
-pip install -e . 
 ```
 
 ### Step 8: Verify installation
