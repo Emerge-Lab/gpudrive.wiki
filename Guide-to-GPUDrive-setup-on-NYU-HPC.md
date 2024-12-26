@@ -142,6 +142,11 @@ If there are no errors, the installation is successful!
 
 ## ⚡️ Usage | Interactive node
 
+---
+
+> [What is an interactive job and when do I need it](https://sites.google.com/nyu.edu/nyu-hpc/training-support/tutorials/slurm-tutorial)?
+
+---
 
 1. Request an interactive compute node, e.g:
 ```bash
@@ -176,6 +181,10 @@ python baselines/ippo/ippo_pufferlib.py
 ```
 
 ## 🚀 Usage | sbatch
+
+---
+> [What is sbatch and when do I need it?](https://sites.google.com/nyu.edu/nyu-hpc/training-support/tutorials/slurm-tutorial#h.co8lqnf1phnh)
+---
 
 1. Define run configurations and hyperparameters to sweep over in `generate_sbatch.py` and run it. This stores an `sbatch` script for you in `LOG_FOLDER`.
 
