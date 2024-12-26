@@ -31,6 +31,12 @@ gunzip overlay-25GB-500K.ext3.gz
 
 This may take a couple of minutes, depending on the size of the overlay image.
 
+- 3. Verify the decompressed overlay image exists:
+
+```bash
+ls /home/$USER/gpudrive/integrations/hpc
+```
+
 <details>
 <summary>What if I want to use a different overlay image?</summary>
 
@@ -41,12 +47,6 @@ To explore all available overlay images:
 
 </details>
 
-
-- 3. Verify the decompressed overlay image exists:
-
-```bash
-ls /home/$USER/gpudrive/integrations/hpc
-```
 
 ### Step 4: Request a GPU
 
@@ -65,7 +65,7 @@ You will see something like:
 [08:33:52 Wed Dec 25 2024] username@ga021.hpc.nyu.edu ~/gpudrive
 ```
 
-Ask Eugene for your account code.
+Ask Eugene for your account code if you don't have one yet.
 
 ### Step 5: Launch Singularity container
 
@@ -126,7 +126,6 @@ We use the manual install option to set up GPUDrive, see the readme for details.
 ```bash
 poetry install
 ```
-
 
 
 - Build C++ codebase:
