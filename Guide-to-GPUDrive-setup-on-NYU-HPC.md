@@ -70,18 +70,18 @@ Ask Eugene for your account code if you don't have one yet.
 
 ### Step 5: Launch Singularity container
 
-Run the following to start the container with GPU support and the overlay image:
-
+Navigate back to main repo:
 ```bash
 cd /home/$USER/gpudrive
 ```
 
+Run the following to start the container with GPU support and the overlay image:
 ```bash
 singularity exec --nv --overlay /scratch/$USER/images/gpudrive/overlay-50G-10M.ext3:rw \
 /scratch/work/public/singularity/cuda12.2.2-cudnn8.9.4-devel-ubuntu22.04.3.sif /bin/bash
 ```
 
-you will see:
+You should see:
 ```bash
 Singularity> 
 ```
