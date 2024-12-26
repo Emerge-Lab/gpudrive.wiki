@@ -92,6 +92,8 @@ Ask Eugene for your account code.
 conda create --name gpudrive python=3.10
 ```
 
+Why use conda? Because currently, the only way to use a Python version > 3.8.6 on the cluster without Docker is with conda. 
+
 - Activate conda environment
 conda activate gpudrive
 
@@ -102,7 +104,7 @@ Now you will see:
 
 ### Step 7: Set up GPUDrive
 
-For details, see the GPUDrive README. Here we use the manual install option.
+We use the manual install option to set up GPUDrive, see the readme for details.
 
 - Build C++ codebase:
 Inside the `gpudrive` folder, run:
@@ -136,7 +138,7 @@ python3
 >>> import gpudrive
 ```
 
-If there are no errors, the installation is successful.
+If there are no errors, the installation is successful!
 
 ## ⚡️ Usage | Interactive node
 
@@ -167,10 +169,11 @@ conda activate gpudrive
 
 5. Run experiments!
 
+e.g., 
+
 ```python
 python baselines/ippo/ippo_pufferlib.py
 ```
-
 
 ## 🚀 Usage | sbatch
 
