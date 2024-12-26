@@ -201,14 +201,13 @@ In short, use `sbatch` for large runs, such as hyperparameter sweeps.
 
 Steps:
 
-1. Define run configurations and hyperparameters to sweep over in `generate_sbatch.py` and run it. This stores an `sbatch` script for you in `LOG_FOLDER`.
+0. [Optional] Define run configurations and hyperparameters to sweep over in `generate_sbatch.py` and run it. This stores an `sbatch` script for you in `LOG_FOLDER`.
 
-2. Submit the jobs using
+1. Submit sbatch jobs using
 
 ```bash
-sbatch hpc/run_scripts/<your_file>.sh
+sbatch hpc/run_scripts/<your_sbatch_script>.sh
 ```
-
 
 
 ## Help 
