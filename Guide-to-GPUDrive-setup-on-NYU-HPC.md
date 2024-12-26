@@ -193,3 +193,9 @@ python baselines/ippo/ippo_pufferlib.py
 ```bash
 sbatch hpc/run_scripts/<your_file>.sh
 ```
+
+
+
+### Help
+--- 
+> Do you encounter issues with one of the steps outlined above? Please reach out in the #code-help channel!
