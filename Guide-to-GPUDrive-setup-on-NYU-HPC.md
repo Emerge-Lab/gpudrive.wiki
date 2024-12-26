@@ -25,13 +25,21 @@ cd /home/$USER/gpudrive/integrations/hpc
 - Copy and decompress the overlay image:
    
 ```bash
-cp /scratch/work/public/overlay-fs-ext3/overlay-10GB-400K.ext3.gz .
-gunzip overlay-10GB-400K.ext3.gz
+cp /scratch/work/public/overlay-fs-ext3/overlay-25GB-500K.ext3.gz .
+gunzip overlay-25GB-500K.ext3.gz
 ```
 
 This may take a couple of minutes, depending on the size of the overlay image.
 
-Note: Other overlay images should work fine as well. 
+<details>
+<summary>What if I want to use a different overlay image?</summary>
+
+To explore all available overlay images:
+```bash
+ ls -l /scratch/work/public/overlay-fs-ext3/
+```
+
+</details>
 
 
 - 3. Verify the decompressed overlay image exists:
@@ -40,7 +48,26 @@ Note: Other overlay images should work fine as well.
 ls /home/$USER/gpudrive/integrations/hpc
 ```
 
-### Step 4: Launch Singularity container
+### Step 4: Request a GPU
+
+```bash
+srun --nodes=1 --tasks-per-node=1 --cpus-per-task=1 --mem=10GB --gres=gpu:1 \
+--time=1:00:00 --account=<ASK> --pty /bin/bash
+```
+Ouput:
+```bash
+>>> srun: job XXXXXXX queued and waiting for resources
+>>> srun: job XXXXXXX has been allocated resources
+```
+
+You will see something like:
+```bash
+[08:33:52 Wed Dec 25 2024] username@ga021.hpc.nyu.edu ~/gpudrive
+```
+
+Ask Eugene for your account code.
+
+### Step 5: Launch Singularity container
 
 Run the following to start the container with GPU support and the overlay image:
 
@@ -64,38 +91,28 @@ Singularity>
 
 ---
 
-### Step 5: Request a GPU
-
-```bash
-srun --nodes=1 --tasks-per-node=1 --cpus-per-task=1 --mem=10GB --gres=gpu:1 \
---time=1:00:00 --account=<ASK> --pty /bin/bash
-```
-Ouput:
-```bash
->>> srun: job 55367179 queued and waiting for resources
->>> srun: job 55367179 has been allocated resources
-```
-
-You will see something like:
-```bash
-[08:33:52 Wed Dec 25 2024] username@ga021.hpc.nyu.edu ~/gpudrive
-```
-
-Ask Eugene for your account code.
 
 ### Step 6: Set up Python environment
 
 - Inside the Singularity container, create a virtual environment:
 
-- One-off step: Create conda environment with Python 3.10
+- One-off step: Create conda environment with Python 3.11
 ```bash
-conda create --name gpudrive python=3.10
+conda env create -f environment.yml
 ```
 
-Why use conda? Because currently, the only way to use a Python version > 3.8.6 on the cluster without Docker is with conda. 
+Alternatively:
+
+```bash
+conda create --name gpudrive python=3.11
+```
+
+Why use conda? Currently, conda is the only way to use a Python version > 3.8.6 on the cluster without Docker. 
 
 - Activate conda environment
+```bash
 conda activate gpudrive
+```
 
 Now you will see:
 ```bash
@@ -105,6 +122,12 @@ Now you will see:
 ### Step 7: Set up GPUDrive
 
 We use the manual install option to set up GPUDrive, see the readme for details.
+
+```bash
+poetry install
+```
+
+
 
 - Build C++ codebase:
 Inside the `gpudrive` folder, run:
@@ -123,7 +146,7 @@ if successful, you'll see
 [100%] Built target my_tests
 ```
 
-- Setup Python components
+- Then, install the Python components
 
 ```bash
 pip install -e . 
