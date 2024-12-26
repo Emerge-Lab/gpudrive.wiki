@@ -77,7 +77,7 @@ cd ../..
 ```
 
 ```bash
-singularity exec --nv --overlay /scratch/$USER/images/gpudrive/overlay-25GB-500K.ext3:rw \
+singularity exec --nv --overlay /scratch/$USER/images/gpudrive/overlay-50G-10M.ext3:rw \
 /scratch/work/public/singularity/cuda12.2.2-cudnn8.9.4-devel-ubuntu22.04.3.sif /bin/bash
 ```
 
