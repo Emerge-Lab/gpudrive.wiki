@@ -180,7 +180,12 @@ conda activate gpudrive
 
 5. Run experiments!
 
-e.g., 
+To run the Pufferlib PPO implementation, install Puffer first (not in requirements.yaml)
+
+```bash
+pip install git+https://github.com/PufferAI/PufferLib.git@gpudrive
+```
+ 
 
 ```python
 python baselines/ippo/ippo_pufferlib.py
