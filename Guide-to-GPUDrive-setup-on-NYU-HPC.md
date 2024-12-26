@@ -131,14 +131,16 @@ If successful, you'll see
 
 ### Step 8: Verify installation
 
-```python
-# Launch Python
+Launch Python:
+```bash
 python3
-# Check GPUDrive import
->>> import gpudrive
+```
+Then run:
+```python
+import gpudrive
 ```
 
-If there are no errors, the installation is successful!
+If there are no errors, the installation was successful!
 
 ## ⚡️ Usage | Interactive node
 
@@ -163,7 +165,7 @@ cd /home/$USER/gpudrive
 3. Launch the Singularity image:
 
 ```bash
-singularity exec --nv --overlay /home/$USER/gpudrive/integrations/hpc/overlay-10GB-400K.ext3:rw \
+singularity exec --nv --overlay /scratch/$USER/images/gpudrive/overlay-50G-10M.ext3:ro \
 /scratch/work/public/singularity/cuda12.2.2-cudnn8.9.4-devel-ubuntu22.04.3.sif /bin/bash
 ```
 
