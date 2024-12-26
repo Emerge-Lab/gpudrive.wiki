@@ -150,6 +150,10 @@ If there are no errors, the installation was successful!
 
 ---
 
+In short, use interactive nodes for code development and testing.
+
+Steps:
+
 1. Request an interactive compute node, e.g:
 ```bash
 srun --nodes=1 --tasks-per-node=1 --cpus-per-task=1 --mem=10GB --gres=gpu:1 \
@@ -187,6 +191,10 @@ python baselines/ippo/ippo_pufferlib.py
 ---
 > [What is sbatch and when do I need it?](https://sites.google.com/nyu.edu/nyu-hpc/training-support/tutorials/slurm-tutorial#h.co8lqnf1phnh)
 ---
+
+In short, use `sbatch` for large runs, such as hyperparameter sweeps. 
+
+Steps:
 
 1. Define run configurations and hyperparameters to sweep over in `generate_sbatch.py` and run it. This stores an `sbatch` script for you in `LOG_FOLDER`.
 
