@@ -73,7 +73,7 @@ Ask Eugene for your account code if you don't have one yet.
 Run the following to start the container with GPU support and the overlay image:
 
 ```bash
-cd ../..
+cd /home/$USER/gpudrive
 ```
 
 ```bash
