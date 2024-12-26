@@ -197,5 +197,7 @@ sbatch hpc/run_scripts/<your_file>.sh
 
 
 ## Help 
+
 --- 
-> Do you encounter issues with one of the steps outlined above? Please reach out in the #code-help channel!
+> Do you encounter issues with one of the steps outlined above? Please reach out in the Emerge lab `#code-help` channel!
+---
