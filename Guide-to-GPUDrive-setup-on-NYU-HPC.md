@@ -146,7 +146,7 @@ If there are no errors, the installation was successful!
 
 ---
 
-> [What is an interactive job and when do I need it](https://sites.google.com/nyu.edu/nyu-hpc/training-support/tutorials/slurm-tutorial)?
+> [What is an interactive job and when should I use it](https://sites.google.com/nyu.edu/nyu-hpc/training-support/tutorials/slurm-tutorial)?
 
 ---
 
@@ -191,10 +191,10 @@ pip install git+https://github.com/PufferAI/PufferLib.git@gpudrive
 python baselines/ippo/ippo_pufferlib.py
 ```
 
-## 🚀 Usage | sbatch
+## 🚀 Usage | `sbatch` [in progress]
 
 ---
-> [What is sbatch and when do I need it?](https://sites.google.com/nyu.edu/nyu-hpc/training-support/tutorials/slurm-tutorial#h.co8lqnf1phnh)
+> [What is sbatch and when should I use it?](https://sites.google.com/nyu.edu/nyu-hpc/training-support/tutorials/slurm-tutorial#h.co8lqnf1phnh)
 ---
 
 In short, use `sbatch` for large runs, such as hyperparameter sweeps. 
