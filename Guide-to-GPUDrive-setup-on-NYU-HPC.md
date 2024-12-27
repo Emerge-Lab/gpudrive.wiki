@@ -142,7 +142,7 @@ import gpudrive
 
 If there are no errors, the installation was successful!
 
-### Using `wandb` and `pufferlib`
+### Using `wandb`, `pufferlib` and running experiments
 
 <details>
 <summary>Setup Weights and Biases</summary>
@@ -183,6 +183,40 @@ pip install git+https://github.com/PufferAI/PufferLib.git@gpudrive
 ```
 
 </details>
+
+<details>
+<summary>Run Self-Play PPO</summary>
+
+Use the `--help` command to see the CLI configurable arguments:
+
+```bash
+Singularity> python baselines/ippo/ippo_pufferlib.py --help
+                                                                                                                                                               
+ Usage: ippo_pufferlib.py [OPTIONS] [CONFIG_PATH]                                                                                                              
+                                                                                                                                                               
+ Run PPO training with the given configuration.                                                                                                                
+                                                                                                                                                               
+╭─ Arguments ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│   config_path      [CONFIG_PATH]  The path to the default configuration file [default: baselines/ippo/config/ippo_ff_puffer.yaml]                           │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Options ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ --collision-weight              FLOAT    The weight for collision penalty [default: None]                                                                   │
+│ --off-road-weight               FLOAT    The weight for off-road penalty [default: None]                                                                    │
+│ --goal-achieved-weight          FLOAT    The weight for goal-achieved reward [default: None]                                                                │
+│ --dist-to-goal-threshold        FLOAT    The distance threshold for goal-achieved [default: None]                                                           │
+│ --sampling-seed                 INTEGER  The seed for sampling scenes [default: None]                                                                       │
+│ --obs-radius                    FLOAT    The radius for the observation [default: None]                                                                     │
+│ --learning-rate                 FLOAT    The learning rate for training [default: None]                                                                     │
+│ --resample-scenes               INTEGER  Whether to resample scenes during training; 0 or 1 [default: None]                                                 │
+│ --resample-interval             INTEGER  The interval for resampling scenes [default: None]                                                                 │
+│ --install-completion                     Install completion for the current shell.                                                                          │
+│ --show-completion                        Show completion for the current shell, to copy it or customize the installation.                                   │
+│ --help                                   Show this message and exit.                                                                                        │
+╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+```
+
+</details>
+
 
 
 ## ⚡️ Usage | Interactive node
