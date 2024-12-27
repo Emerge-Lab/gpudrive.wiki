@@ -2,7 +2,7 @@
 
 ### `v.0.3.0`
 
-We are currently working towards release `v0.3.0`. Features to be included in this release are found [here](https://github.com/orgs/Emerge-Lab/projects/3/views/1).
+We are currently working at release `v0.3.0`. 
 
 ## General Guidelines
 
