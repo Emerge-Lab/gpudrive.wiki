@@ -191,7 +191,7 @@ pip install git+https://github.com/PufferAI/PufferLib.git@gpudrive
 python baselines/ippo/ippo_pufferlib.py
 ```
 
-## 🚀 Usage | `sbatch` [in progress]
+## 🚀 Usage | `sbatch` 
 
 ---
 > [What is sbatch and when should I use it?](https://sites.google.com/nyu.edu/nyu-hpc/training-support/tutorials/slurm-tutorial#h.co8lqnf1phnh)
