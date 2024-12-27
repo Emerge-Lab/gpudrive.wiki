@@ -130,7 +130,7 @@ If successful, you'll see
 ```
 
 <details>
-<summary>**Installing pufferlib**</summary>
+<summary>Installing pufferlib</summary>
 
 Install PufferLib with SSL Certificate Fixes
 
