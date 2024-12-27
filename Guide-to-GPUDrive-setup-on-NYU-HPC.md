@@ -213,7 +213,7 @@ python examples/experiments/scripts/generate_sbatch.py
 sbatch <your_sbatch_script>.sh
 ```
 
-Through the use of [job arrays](https://sites.google.com/nyu.edu/nyu-hpc/training-support/general-hpc-topics/slurm-submitting-jobs), all the specified runs are launched at once.
+Through the use of [job arrays](https://sites.google.com/nyu.edu/nyu-hpc/training-support/general-hpc-topics/slurm-submitting-jobs#h.edwy8r30ukfj), all the specified runs are launched at once.
 
 
 ## Help 
