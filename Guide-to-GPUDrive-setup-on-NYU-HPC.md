@@ -129,6 +129,33 @@ If successful, you'll see
 [100%] Built target my_tests
 ```
 
+<details>
+<summary>**Installing pufferlib**</summary>
+
+Install PufferLib with SSL Certificate Fixes
+
+1. **Update Certifi Package**  
+Ensure the `certifi` package (provides root certificates) is up-to-date:  
+```bash
+pip install --upgrade certifi
+```  
+**Why?**  
+Keeps SSL certificates current to avoid issues with secure connections.
+
+2. **Set Trusted Certificates Manually (if needed)**  
+Explicitly set the certificate bundle:  
+```bash
+export SSL_CERT_FILE=$(python -m certifi)
+export REQUESTS_CA_BUNDLE=$(python -m certifi)
+```  
+
+3. Install pufferlib
+```bash
+pip install git+https://github.com/PufferAI/PufferLib.git@gpudrive
+```
+
+</details>
+
 ### Step 8: Verify installation
 
 Launch Python:
