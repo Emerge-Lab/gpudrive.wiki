@@ -129,6 +129,19 @@ If successful, you'll see
 [100%] Built target my_tests
 ```
 
+### Step 8: Verify installation
+
+Launch Python:
+```bash
+python3
+```
+Then run:
+```python
+import gpudrive
+```
+
+If there are no errors, the installation was successful!
+
 ### Using `wandb` and `pufferlib`
 
 <details>
@@ -171,18 +184,6 @@ pip install git+https://github.com/PufferAI/PufferLib.git@gpudrive
 
 </details>
 
-### Step 8: Verify installation
-
-Launch Python:
-```bash
-python3
-```
-Then run:
-```python
-import gpudrive
-```
-
-If there are no errors, the installation was successful!
 
 ## ⚡️ Usage | Interactive node
 
