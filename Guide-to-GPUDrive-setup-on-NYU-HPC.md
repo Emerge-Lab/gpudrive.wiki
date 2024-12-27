@@ -159,7 +159,7 @@ Steps:
 srun --nodes=1 --tasks-per-node=1 --cpus-per-task=1 --mem=10GB --gres=gpu:1 \
 --time=1:00:00 --account=<account_number> --pty /bin/bash
 ```
-Replace `<account_number>` with the your project number.
+Replace `<account_number>` with your project number.
 
 2. Navigate to repository:
 ```bash
@@ -201,13 +201,19 @@ In short, use `sbatch` for large runs, such as hyperparameter sweeps.
 
 Steps:
 
-0. [Optional] Define run configurations and hyperparameters to sweep over in `generate_sbatch.py` and run it. This stores an `sbatch` script for you in `LOG_FOLDER`.
+0. [Optional] Define run configurations and hyperparameters to sweep over in `generate_sbatch.py`. Running it stores an sbatch script.
+
+```bash
+python examples/experiments/scripts/generate_sbatch.py
+```
 
 1. Submit sbatch jobs using
 
 ```bash
-sbatch hpc/run_scripts/<your_sbatch_script>.sh
+sbatch <your_sbatch_script>.sh
 ```
+
+Through the use of [job arrays](https://sites.google.com/nyu.edu/nyu-hpc/training-support/general-hpc-topics/slurm-submitting-jobs), all the specified runs are launched at once.
 
 
 ## Help 
