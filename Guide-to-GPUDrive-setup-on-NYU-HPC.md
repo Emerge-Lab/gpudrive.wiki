@@ -129,8 +129,23 @@ If successful, you'll see
 [100%] Built target my_tests
 ```
 
+### Using `wandb` and `pufferlib`
+
 <details>
-<summary>Installing pufferlib</summary>
+<summary>Setup Weights and Biases</summary>
+
+0. [Create `wandb` account and authorize](https://docs.wandb.ai/quickstart/)
+
+1. Set trusted certificates
+
+```bash
+export SSL_CERT_FILE=$(python -m certifi)
+export REQUESTS_CA_BUNDLE=$(python -m certifi)
+```
+</details>
+
+<details>
+<summary>Setup Pufferlib</summary>
 
 Install PufferLib with SSL Certificate Fixes
 
