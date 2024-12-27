@@ -145,7 +145,7 @@ If there are no errors, the installation was successful!
 ### Using `wandb`, `pufferlib` and running experiments
 
 <details>
-<summary>Setup Weights and Biases</summary>
+<summary>Set up Weights and Biases</summary>
 
 0. [Create `wandb` account and authorize](https://docs.wandb.ai/quickstart/)
 
@@ -158,7 +158,7 @@ export REQUESTS_CA_BUNDLE=$(python -m certifi)
 </details>
 
 <details>
-<summary>Setup Pufferlib</summary>
+<summary>Set up Pufferlib</summary>
 
 Install PufferLib with SSL Certificate Fixes
 
