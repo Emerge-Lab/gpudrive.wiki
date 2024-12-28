@@ -278,7 +278,7 @@ In short, use `sbatch` for large runs, such as hyperparameter sweeps.
 
 Steps:
 
-0. [Optional] Define run configurations and hyperparameters to sweep over in `generate_sbatch.py`. Running it stores an sbatch script.
+0. [Optional] Define run configurations and hyperparameters to sweep over in [`generate_sbatch.py`](https://github.com/Emerge-Lab/gpudrive/blob/dev/examples/experiments/generate_sbatch.py). Running it stores an sbatch script.
 
 ```bash
 python examples/experiments/scripts/generate_sbatch.py
