@@ -102,7 +102,7 @@ Singularity>
 conda env create -f environment.yml
 ```
 
-Why use conda? Currently, conda is the only way to use a Python version > 3.8.6 on the NYU HPC without Docker. 
+Why use conda? Currently, conda is an easy way to use a Python version > 3.8.6 on the NYU HPC without Docker. 
 
 - Activate conda environment
 ```bash
@@ -117,10 +117,6 @@ Now you should see:
 ### Step 7: Set up GPUDrive
 
 We use the manual install option to set up GPUDrive, see the README for details.
-
-```bash
-poetry install
-```
 
 If successful, you'll see
 
@@ -190,33 +186,8 @@ pip install git+https://github.com/PufferAI/PufferLib.git@gpudrive
 Use the `--help` command to see the CLI configurable arguments:
 
 ```bash
-Singularity> python baselines/ippo/ippo_pufferlib.py --help
-                                                                                                                                                               
- Usage: ippo_pufferlib.py [OPTIONS] [CONFIG_PATH]                                                                                                              
-                                                                                                                                                               
- Run PPO training with the given configuration.                                                                                                                
-                                                                                                                                                               
-╭─ Arguments ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
-│   config_path      [CONFIG_PATH]  The path to the default configuration file [default: baselines/ippo/config/ippo_ff_puffer.yaml]                           │
-╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
-╭─ Options ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
-│ --collision-weight              FLOAT    The weight for collision penalty [default: None]                                                                   │
-│ --off-road-weight               FLOAT    The weight for off-road penalty [default: None]                                                                    │
-│ --goal-achieved-weight          FLOAT    The weight for goal-achieved reward [default: None]                                                                │
-│ --dist-to-goal-threshold        FLOAT    The distance threshold for goal-achieved [default: None]                                                           │
-│ --sampling-seed                 INTEGER  The seed for sampling scenes [default: None]                                                                       │
-│ --obs-radius                    FLOAT    The radius for the observation [default: None]                                                                     │
-│ --learning-rate                 FLOAT    The learning rate for training [default: None]                                                                     │
-│ --resample-scenes               INTEGER  Whether to resample scenes during training; 0 or 1 [default: None]                                                 │
-│ --resample-interval             INTEGER  The interval for resampling scenes [default: None]                                                                 │
-│ --install-completion                     Install completion for the current shell.                                                                          │
-│ --show-completion                        Show completion for the current shell, to copy it or customize the installation.                                   │
-│ --help                                   Show this message and exit.                                                                                        │
-╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Singularity> python baselines/ppo/ppo_pufferlib.py --help
 ```
-
-</details>
-
 
 
 ## ⚡️ Usage | Interactive node
