@@ -102,6 +102,8 @@ Singularity>
 conda env create -f environment.yml
 ```
 
+See [the docs](https://sites.google.com/nyu.edu/nyu-hpc/hpc-systems/greene/software/singularity-with-miniconda) for how to set up a conda environment on Greene. 
+
 Why use conda? Currently, conda is an easy way to use a Python version > 3.8.6 on the NYU HPC without Docker. 
 
 - Activate conda environment
