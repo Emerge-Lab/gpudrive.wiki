@@ -190,7 +190,7 @@ Use the `--help` command to see the CLI configurable arguments:
 ```bash
 Singularity> python baselines/ppo/ppo_pufferlib.py --help
 ```
-
+</details>
 
 ## ⚡️ Usage | Interactive node
 
